@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">ETHARA.AI logo</title>
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c5dff"/>
+      <stop offset="100%" stop-color="#0931b7"/>
+    </linearGradient>
+    <linearGradient id="blueLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85b7ff"/>
+      <stop offset="100%" stop-color="#2d6cff"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#8fb7ff" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#88b4ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="#0c0f17" />
+  <g filter="url(#softGlow)">
+    <circle cx="64" cy="64" r="62" fill="url(#glow)" opacity="0.28" />
+  </g>
+  <path d="M34 28 L74 28 L98 52 L98 76 L74 100 L34 100 L14 80 L14 48 Z" fill="url(#blueGrad)" />
+  <path d="M34 28 L34 48 L68 48 L68 68 L34 68 L34 100" fill="url(#blueLight)" opacity="0.82" />
+  <path d="M74 28 L98 52 L74 76 L50 52 Z" fill="url(#shine)" opacity="0.76" />
+  <path d="M34 48 L14 48 L34 68 L56 68 L74 52 L50 36 Z" fill="#1f49d8" opacity="0.95" />
+  <path d="M74 76 L98 76 L74 100 L50 76 Z" fill="#2350f8" opacity="0.88" />
+  <path d="M74 28 L98 52" stroke="#9bc3ff" stroke-width="3" opacity="0.72" />
+  <path d="M34 48 L14 48" stroke="#8fb7ff" stroke-width="3" opacity="0.72" />
+  <path d="M74 76 L98 76" stroke="#8fb7ff" stroke-width="3" opacity="0.72" />
+  <path d="M34 100 L14 80" stroke="#7fa7ff" stroke-width="3" opacity="0.72" />
+</svg>
